@@ -188,3 +188,7 @@ streamlit run frontend/app.py
 4. Open the local URL displayed in the terminal.
 
 Make sure the backend is running before using the frontend.
+
+## Dashboard Preview
+
+![Task Manager Dashboard](screenshots/dashboard.png)
