@@ -152,3 +152,39 @@ Task-Manager/
 ├── requirements.txt
 └── README.md
 ```
+## Frontend
+
+The project includes a Streamlit-based frontend connected to the FastAPI backend.
+
+### Features
+- User Registration and Login
+- JWT Authentication
+- Add and View Tasks
+- Update Task Details
+- Mark Tasks as Completed
+- Delete Tasks
+- Dashboard with Task Statistics
+
+### Setup
+
+1. Install frontend dependencies:
+
+```bash
+pip install streamlit requests
+```
+
+2. Start the FastAPI backend:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+3. Open another terminal and run the Streamlit frontend:
+
+```bash
+streamlit run frontend/app.py
+```
+
+4. Open the local URL displayed in the terminal.
+
+Make sure the backend is running before using the frontend.
